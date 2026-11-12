@@ -1,4 +1,4 @@
-package dto;
+package addressbook.dto;
 /*
  * 연락처 베이스(부모) 클래스
  * - 개인연락처, 회사연락처가 공통으로 가지는 항목을 정의한다.

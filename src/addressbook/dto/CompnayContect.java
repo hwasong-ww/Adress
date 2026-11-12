@@ -1,4 +1,4 @@
-package dto;
+package addressbook.dto;
 /**
  * 회사연락처 DTO
  * - Contact를 상속하고, 회사연락처에만 필요한 항목을 추가한다.

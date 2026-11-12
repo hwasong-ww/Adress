@@ -1,6 +1,6 @@
-package dto;
+package addressbook.dto;
 /*
--개인 연락처 dto
+-개인 연락처 addressbook.dto
 -COntect를 상속하고 ,개인 연락처에만 필요항목을 추가
  */
 public class PersonalContect  extends Contact{
@@ -19,11 +19,6 @@ public class PersonalContect  extends Contact{
         this.Relation = relation;
 
     }
-    //만약에,,,,
-    public PersonalContect(String name, String phone, String email, String relation) {
-
-    }
-
 
     //부모의 toString()을 재정의-> 부모내용+자식 고유 내용
     @Override
