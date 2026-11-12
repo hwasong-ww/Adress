@@ -30,4 +30,21 @@ public class ContactService {
     }
 
 }// ContactService end
+/*
+//전달 받은 문자열을 포함한 이름 검색
+public ArrayList<Contact> serchByName(String keyword){
+    //ArraryList를 새로 작성
+    //리스트의 모든 객체를 반복
+    //한 객체의 이름에 keyword가 포함되면 해당 객체를 새리스트에 추가
+    //반복을 모두 종료한 후 검색된 연락처 객체기 포함된 ArraryList 리턴
+    ArrayList<Contact> result=new ArrayList<>();
+    for (Contact c: list){
+        if(c.getName().contains(keyword)){
+            result.add(c);
+        }
+    }
+    return result;
+}
+
+ */
 

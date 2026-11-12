@@ -148,23 +148,30 @@ public class AddressBookMain {
         System.out.println("검색할 이름 (일부 가능): ");
         String name=scan.nextLine();
 
-        for (int i = 0; i < name.length(); i++) {
-            char s =name.charAt(i); //검색할 이름을 쪼개기
-            ArrayList<Contact> list=service.getAllContacts();
-            boolean check=false; //찾은것만 출력하게 하고싶으니까
-
-            for (int j = 0; j <list.size() ; j++) {
-                if (list.get(j).getName().contains(name)) {
-                    System.out.println(list.get(j));
-                    check=true;
-                    break;
-                }
-            }//Select.for(2) end
-            if (!check) { //check= false 일때
-                System.out.println("검색한 내용이 없습니다.");
+        for (Contact contact : service.getAllContacts()) {
+            if(contact.getName().contains(name)){
+                System.out.println(contact);
             }
+        }
 
-        }//Select.for(1) end
+
+//        for (int i = 0; i < name.length(); i++) {
+//            char s =name.charAt(i); //검색할 이름을 쪼개기
+//            ArrayList<Contact> list=service.getAllContacts();
+//            boolean check=false; //찾은것만 출력하게 하고싶으니까
+//
+//            for (int j = 0; j <list.size() ; j++) {
+//                if (list.get(j).getName().contains(name)) {
+//                    System.out.println(list.get(j));
+//                    check=true;
+//                    break;
+//                }
+//            }//Select.for(2) end
+//            if (!check) { //check= false 일때
+//                System.out.println("검색한 내용이 없습니다.");
+//            }
+//
+//        }//Select.for(1) end
 
     }//Select end
 
